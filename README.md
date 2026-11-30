@@ -9,6 +9,8 @@ real agent tooling without being tied to a desktop-only client let you code from
 your desktop, tablet, or phone with an intelligent, persistent, and rich
 experience.
 
+⚠️ Development is on hold. Tabminal’s core idea is to maintain stable, server-side sessions, and a recent project, [Rex](https://www.superlogical.com/), does this very well. I encourage everyone to give it a try. Tabminal may return if new breakthroughs emerge or there’s an opportunity to offer a more convenient workflow. For now, I’ll primarily be using Rex.
+
 ![Tabminal Banner](public/favicon.svg)
 
 ## What It Does
